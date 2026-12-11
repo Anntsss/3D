@@ -8,7 +8,7 @@ window.PROJECTS = [
   {
     "slug": "flagship-character",
     "title": "Flagship Character",
-    "tagline": "Stylized character, full pipeline: concept, sculpt, hand-painted textures, rig and animation in Unity.",
+    "tagline": "Stylized character, full pipeline: concept, sculpt, hand-painted textures, rig and animation in Blender, integrated into Unity.",
     "year": "2026",
     "group": "new",
     "featured": true,
@@ -62,7 +62,7 @@ window.PROJECTS = [
   {
     "slug": "rewards-chest",
     "title": "Rewards & Chest",
-    "tagline": "Reward props, a chest-opening animation with VFX and a UI reward pop-up in Unity.",
+    "tagline": "Reward props and a chest-opening animation, assembled in Unity with VFX and a UI reward pop-up.",
     "year": "2026",
     "group": "new",
     "featured": false,
