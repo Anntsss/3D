@@ -102,3 +102,10 @@ main.wrap { padding-top: 32px; padding-bottom: 64px; }
 .contact-list span { color: var(--muted); }
 .todo { color: var(--muted); }
 .noscript { text-align: center; }
+
+/* Focus links (home) and filters (Work) */
+.focus { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 40px; }
+.focus a, .filters button { border: 1px solid var(--line); border-radius: 99px; padding: 8px 16px; text-decoration: none; background: none; font: inherit; color: var(--text); cursor: pointer; }
+.focus a:hover, .filters button:hover { border-color: var(--text); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.filters button[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }

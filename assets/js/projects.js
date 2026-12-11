@@ -1,8 +1,9 @@
 // List of projects shown in the grids (home + Work).
 // Order here = order on the Work page. 'featured: true' = shown on the home page (up to 6).
 // 'thumb': path to a cover image, e.g. "assets/work/flagship-character/thumb.webp". Empty = placeholder.
+// 'tags': used by the filter buttons on the Work page.
 // 'hidden: true' = page exists but is not shown in the grids.
-window.FEATURED_ORDER = ["flagship-character", "playable-garden", "room-makeover", "vegetation-kit", "rewards-chest", "mother-and-father"];
+window.FEATURED_ORDER = ["flagship-character", "animated-scene", "playable-garden", "character-rig", "vegetation-kit", "mother-and-father"];
 window.PROJECTS = [
   {
     "slug": "flagship-character",
@@ -11,6 +12,10 @@ window.PROJECTS = [
     "year": "2026",
     "group": "new",
     "featured": true,
+    "tags": [
+      "Characters",
+      "Animation"
+    ],
     "hidden": false,
     "thumb": ""
   },
@@ -21,6 +26,10 @@ window.PROJECTS = [
     "year": "2026",
     "group": "new",
     "featured": false,
+    "tags": [
+      "Characters",
+      "Animation"
+    ],
     "hidden": false,
     "thumb": ""
   },
@@ -30,7 +39,10 @@ window.PROJECTS = [
     "tagline": "Cozy interior in three renovation states, built from modular pieces in Unity.",
     "year": "2026",
     "group": "new",
-    "featured": true,
+    "featured": false,
+    "tags": [
+      "Environment"
+    ],
     "hidden": false,
     "thumb": ""
   },
@@ -41,6 +53,9 @@ window.PROJECTS = [
     "year": "2026",
     "group": "new",
     "featured": false,
+    "tags": [
+      "Props"
+    ],
     "hidden": false,
     "thumb": ""
   },
@@ -50,7 +65,11 @@ window.PROJECTS = [
     "tagline": "Reward props, a chest-opening animation with VFX and a UI reward pop-up in Unity.",
     "year": "2026",
     "group": "new",
-    "featured": true,
+    "featured": false,
+    "tags": [
+      "Props",
+      "Animation"
+    ],
     "hidden": false,
     "thumb": ""
   },
@@ -61,6 +80,9 @@ window.PROJECTS = [
     "year": "2026",
     "group": "new",
     "featured": false,
+    "tags": [
+      "Props"
+    ],
     "hidden": false,
     "thumb": ""
   },
@@ -71,6 +93,9 @@ window.PROJECTS = [
     "year": "2026",
     "group": "new",
     "featured": true,
+    "tags": [
+      "Environment"
+    ],
     "hidden": false,
     "thumb": ""
   },
@@ -81,6 +106,38 @@ window.PROJECTS = [
     "year": "2026",
     "group": "new",
     "featured": true,
+    "tags": [
+      "Environment",
+      "Animation"
+    ],
+    "hidden": false,
+    "thumb": ""
+  },
+  {
+    "slug": "character-rig",
+    "title": "Character Rig",
+    "tagline": "Body and facial rig for a stylized character: controls, clean deformation, export to Unity.",
+    "year": "2026",
+    "group": "new",
+    "featured": true,
+    "tags": [
+      "Characters",
+      "Animation"
+    ],
+    "hidden": false,
+    "thumb": ""
+  },
+  {
+    "slug": "animated-scene",
+    "title": "Animated Scene",
+    "tagline": "A 15–30 s scene with two characters: acting, timing, camera and light.",
+    "year": "2026",
+    "group": "new",
+    "featured": true,
+    "tags": [
+      "Animation",
+      "Characters"
+    ],
     "hidden": false,
     "thumb": ""
   },
@@ -91,6 +148,10 @@ window.PROJECTS = [
     "year": "2023",
     "group": "gallery",
     "featured": true,
+    "tags": [
+      "Characters",
+      "Animation"
+    ],
     "hidden": false,
     "thumb": ""
   },
@@ -101,6 +162,10 @@ window.PROJECTS = [
     "year": "2022",
     "group": "gallery",
     "featured": false,
+    "tags": [
+      "Environment",
+      "Props"
+    ],
     "hidden": false,
     "thumb": ""
   },
@@ -111,6 +176,10 @@ window.PROJECTS = [
     "year": "2023",
     "group": "gallery",
     "featured": false,
+    "tags": [
+      "Characters",
+      "Animation"
+    ],
     "hidden": false,
     "thumb": ""
   },
@@ -121,6 +190,7 @@ window.PROJECTS = [
     "year": "",
     "group": "extra",
     "featured": false,
+    "tags": [],
     "hidden": true,
     "thumb": ""
   }

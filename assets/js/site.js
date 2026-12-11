@@ -79,6 +79,30 @@
     grid.innerHTML = list.map(card).join("");
   });
 
+  // ---- Filters on the Work page (work/?tag=Animation opens a filtered view) ----
+  var filters = document.querySelector("[data-filters]");
+  var allGrid = document.querySelector('[data-grid="all"]');
+  if (filters && allGrid) {
+    var TAGS = ["All", "Characters", "Animation", "Environment", "Props"];
+    var current = new URLSearchParams(location.search).get("tag") || "All";
+    if (TAGS.indexOf(current) === -1) current = "All";
+    var render = function () {
+      filters.innerHTML = TAGS.map(function (t) {
+        return '<button type="button" data-tag="' + t + '"' + (t === current ? ' aria-pressed="true"' : ' aria-pressed="false"') + ">" + t + "</button>";
+      }).join("");
+      var list = current === "All" ? all : all.filter(function (p) { return (p.tags || []).indexOf(current) !== -1; });
+      allGrid.innerHTML = list.map(card).join("");
+    };
+    filters.addEventListener("click", function (ev) {
+      var b = ev.target.closest("button[data-tag]");
+      if (!b) return;
+      current = b.dataset.tag;
+      history.replaceState(null, "", current === "All" ? location.pathname : "?tag=" + current);
+      render();
+    });
+    render();
+  }
+
   // ---- Previous / next project ----
   var slug = document.body.dataset.slug;
   var pnav = document.querySelector("[data-project-nav]");
