@@ -26,7 +26,7 @@
     }).join("");
     header.outerHTML =
       '<header class="site-header"><div class="wrap bar">' +
-      '<a class="brand" href="' + root + '">Anna Tikhonova<span>Senior 3D Artist</span></a>' +
+      '<a class="brand" href="' + root + '">Anna Tikhonova<span>3D Generalist</span></a>' +
       '<button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>' +
       '<nav id="site-nav" class="site-nav">' + links + "</nav>" +
       "</div></header>";
